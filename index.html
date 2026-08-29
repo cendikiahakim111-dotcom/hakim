@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Hakim CS</title>
+  
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Styling: Font Times New Roman & Warna Hijau -->
+  <style>
+    :root {
+      --primary-green: #00ff66;
+      --dark-green: #00b347;
+      --accent-green: #25d366;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      color: #e0e0e0;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Override teks & aksen dengan palet hijau */
+    .text-green {
+      color: var(--primary-green) !important;
+    }
+
+    .bg-green {
+      background-color: var(--primary-green) !important;
+      color: #000 !important;
+    }
+
+    .border-green {
+      border-color: var(--primary-green) !important;
+    }
+
+    .btn-green {
+      background-color: var(--primary-green);
+      color: #000;
+      font-weight: bold;
+      border: 1px solid var(--primary-green);
+      transition: all 0.2s ease-in-out;
+    }
+
+    .btn-green:hover {
+      background-color: var(--dark-green);
+      border-color: var(--dark-green);
+      color: #fff;
+    }
+
+    .btn-outline-green {
+      background-color: transparent;
+      color: var(--primary-green);
+      border: 1px solid var(--primary-green);
+      font-weight: bold;
+      transition: all 0.2s ease-in-out;
+    }
+
+    .btn-outline-green:hover {
+      background-color: var(--primary-green);
+      color: #000;
+    }
+
+    .card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 255, 102, 0.15);
+    }
+
+    .progress-bar-green {
+      background-color: var(--primary-green);
+      color: #000;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body class="bg-body text-body">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg border-bottom border-secondary border-opacity-25 sticky-top bg-body">
+    <div class="container py-2">
+      <a class="navbar-brand fw-bold fs-3 text-green" href="#">
+        <i class="bi bi-shield-shaded me-1"></i> Hakim CS
+      </a>
+      <button class="navbar-toggler border-green" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+          <li class="nav-item">
+            <a class="nav-link text-green fw-semibold" href="#hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-green fw-semibold" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-green fw-semibold" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-green fw-semibold" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-green fw-semibold" href="#contact">Contact</a>
+          </li>
+          <!-- Toggle Dark / Light Mode -->
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button id="themeToggleBtn" class="btn btn-outline-green btn-sm rounded-pill px-3" type="button" aria-label="Toggle theme">
+              <i id="themeIcon" class="bi bi-sun-fill me-1"></i>
+              <span id="themeText">Light Mode</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <header id="hero" class="py-5 border-bottom border-secondary border-opacity-25">
+    <div class="container py-lg-5">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-8">
+          <div class="badge bg-green mb-3 px-3 py-2 text-uppercase fw-bold letter-spacing-1">
+            Status: Aktif
+          </div>
+          <h1 class="display-3 fw-bolder text-green mb-3">
+            Pengedar Narkoba
+          </h1>
+          <p class="lead fs-4 fst-italic text-secondary mb-4">
+            "Most Wanted BNN &amp; Interpol"
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#projects" class="btn btn-green btn-lg px-4">
+              <i class="bi bi-folder-check me-1"></i> Lihat Portofolio
+            </a>
+            <a href="#contact" class="btn btn-outline-green btn-lg px-4">
+              <i class="bi bi-chat-dots me-1"></i> Hubungi
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-center">
+          <div class="p-4 border border-green rounded-3 shadow-lg bg-body-tertiary">
+            <i class="bi bi-incognito text-green" style="font-size: 5rem;"></i>
+            <h4 class="mt-3 fw-bold text-green">Hakim CS</h4>
+            <p class="text-muted small mb-0">STM Pasar Kambing Alumni</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section id="about" class="py-5 border-bottom border-secondary border-opacity-25">
+    <div class="container py-lg-4">
+      <h2 class="text-green fw-bold mb-4 border-start border-4 border-success ps-3">
+        Tentang Saya
+      </h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-green bg-body-tertiary">
+            <div class="card-body">
+              <h5 class="card-title text-green fw-bold">
+                <i class="bi bi-mortarboard me-2"></i> Latar Belakang
+              </h5>
+              <p class="card-text fs-5">
+                STM Pasar Kambing
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-green bg-body-tertiary">
+            <div class="card-body">
+              <h5 class="card-title text-green fw-bold">
+                <i class="bi bi-cash-coin me-2"></i> Motivasi / Ketertarikan
+              </h5>
+              <p class="card-text fs-5">
+                Biar dapet duit
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-green bg-body-tertiary">
+            <div class="card-body">
+              <h5 class="card-title text-green fw-bold">
+                <i class="bi bi-book-half me-2"></i> Sedang Belajar
+              </h5>
+              <p class="card-text fs-5">
+                Organized Crime
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section id="skills" class="py-5 border-bottom border-secondary border-opacity-25">
+    <div class="container py-lg-4">
+      <h2 class="text-green fw-bold mb-4 border-start border-4 border-success ps-3">
+        Keahlian (Skills)
+      </h2>
+      <div class="row g-4">
+        <!-- Skill 1 -->
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded bg-body-tertiary">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="fw-bold text-green">Logistik &amp; Distribusi Lapangan</span>
+              <span class="badge bg-green">Mahir</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Mahir" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar progress-bar-green" style="width: 90%">90%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded bg-body-tertiary">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="fw-bold text-green">Manajemen Risiko &amp; Operasional</span>
+              <span class="badge bg-success">Menengah</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Menengah" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar progress-bar-green" style="width: 65%">65%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary border-opacity-25 rounded bg-body-tertiary">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="fw-bold text-green">Organized Crime Strategy</span>
+              <span class="badge bg-warning text-dark">Pemula</span>
+            </div>
+            <div class="progress" role="progressbar" aria-label="Pemula" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar progress-bar-green" style="width: 35%">35%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section id="projects" class="py-5 border-bottom border-secondary border-opacity-25">
+    <div class="container py-lg-4">
+      <h2 class="text-green fw-bold mb-4 border-start border-4 border-success ps-3">
+        Projects
+      </h2>
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-green bg-body-tertiary">
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge bg-green">Operasi 01</span>
+              </div>
+              <h5 class="card-title text-green fw-bold">Sistem Monitoring Jalur Tikus</h5>
+              <p class="card-text flex-grow-1">
+                Pemetaan jalur pergerakan distribusi terenkripsi dengan tracking real-time.
+              </p>
+              <p class="text-muted small mb-0">
+                <strong>Teknologi:</strong> GPS Tracker, Radio Frequency, Encrypted Chat
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-green bg-body-tertiary">
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge bg-green">Operasi 02</span>
+              </div>
+              <h5 class="card-title text-green fw-bold">Automated Money Laundering Ledger</h5>
+              <p class="card-text flex-grow-1">
+                Pencatatan mutasi kas tanpa jejak digital terpusat untuk perputaran dana cepat.
+              </p>
+              <p class="text-muted small mb-0">
+                <strong>Teknologi:</strong> Offshore Accounts, Shell Corp, Python Ledger
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 border-secondary border-opacity-50 bg-body-tertiary">
+            <div class="card-body d-flex flex-column justify-content-center text-center py-4">
+              <i class="bi bi-hourglass-split text-green mb-3" style="font-size: 2.5rem;"></i>
+              <h5 class="card-title text-green fw-bold">Project Akan Datang</h5>
+              <p class="card-text text-muted">
+                Ekspansi sindikat skala internasional &amp; otomatisasi logistik bawah tanah.
+              </p>
+              <p class="text-muted small mb-0">
+                <strong>Teknologi:</strong> Segera Hadir
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section id="contact" class="py-5">
+    <div class="container py-lg-4">
+      <h2 class="text-green fw-bold mb-4 border-start border-4 border-success ps-3">
+        Kontak Utama
+      </h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <a href="https://wa.me/" target="_blank" class="btn btn-outline-green w-100 py-3 text-start d-flex align-items-center justify-content-between text-decoration-none">
+            <span><i class="bi bi-whatsapp me-2 fs-5"></i> WhatsApp</span>
+            <span class="badge bg-green">Hubungi</span>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="https://instagram.com/" target="_blank" class="btn btn-outline-green w-100 py-3 text-start d-flex align-items-center justify-content-between text-decoration-none">
+            <span><i class="bi bi-instagram me-2 fs-5"></i> Instagram</span>
+            <span class="badge bg-green">@hakimcs</span>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="mailto:hakimcs@protonmail.com" class="btn btn-outline-green w-100 py-3 text-start d-flex align-items-center justify-content-between text-decoration-none">
+            <span><i class="bi bi-envelope-at me-2 fs-5"></i> Email Terenkripsi</span>
+            <span class="badge bg-green">Kirim Email</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-top border-secondary border-opacity-25 py-4 text-center">
+    <div class="container">
+      <p class="mb-0 text-green">&copy; 2026 Hakim CS - All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- ==================== DARK/LIGHT MODE SCRIPT ==================== -->
+  <script>
+    // Ambil preferensi tema dari localStorage atau default ke 'dark'
+    const getStoredTheme = () => localStorage.getItem('theme');
+    const setStoredTheme = theme => localStorage.setItem('theme', theme);
+
+    const getPreferredTheme = () => {
+      const storedTheme = getStoredTheme();
+      if (storedTheme) {
+        return storedTheme;
+      }
+      return 'dark';
+    };
+
+    const setTheme = theme => {
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      updateToggleUI(theme);
+    };
+
+    const updateToggleUI = theme => {
+      const themeIcon = document.getElementById('themeIcon');
+      const themeText = document.getElementById('themeText');
+      if (!themeIcon || !themeText) return;
+
+      if (theme === 'dark') {
+        themeIcon.className = 'bi bi-sun-fill me-1';
+        themeText.textContent = 'Light Mode';
+      } else {
+        themeIcon.className = 'bi bi-moon-fill me-1';
+        themeText.textContent = 'Dark Mode';
+      }
+    };
+
+    // Inisialisasi tema saat halaman dimuat
+    const currentTheme = getPreferredTheme();
+    setTheme(currentTheme);
+
+    // Event listener tombol toggle tema
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const activeTheme = document.documentElement.getAttribute('data-bs-theme');
+      const newTheme = activeTheme === 'dark' ? 'light' : 'dark';
+      setStoredTheme(newTheme);
+      setTheme(newTheme);
+    });
+  </script>
+</body>
+</html>
+
